@@ -1,4 +1,4 @@
-##The Kolmogorov Turbulent Spectrum
+## The Kolmogorov Turbulent Spectrum
 
 Assume turbulent fluid has a high-Reynolds-number and is incompressible. At sufficiently small scales (inertial range), the turbulence is statistically isotropic; energy is injected at large scales and cascades without dissipation down to smaller scales. The cascade rate of kinetic energy per unit mass, $\varepsilon$, is constant across scales in the inertial range.
 
