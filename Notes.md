@@ -1,6 +1,6 @@
 ## The Kolmogorov Turbulent Spectrum
 
-Assume turbulent fluid has a high-Reynolds-number and is incompressible. At sufficiently small scales (inertial range), the turbulence is statistically isotropic; energy is injected at large scales and cascades without dissipation down to smaller scales. The cascade rate of kinetic energy per unit mass, $\varepsilon$, is constant across scales in the inertial range.
+Assume turbulent fluid has a high-Reynolds-number ($Re=uL/\nu$, where $u$ is the flow speed, $L$ is length, and $\nu$ is the kinematic viscosity) and is incompressible ($\partial\rho/\partial t=0$). At sufficiently small scales (inertial range), the turbulence is statistically isotropic; energy is injected at large scales and cascades without dissipation down to smaller scales. The cascade rate of kinetic energy per unit mass, $\varepsilon$, is constant across scales in the inertial range.
 
 From dimension arguments, we can deduce the energy spectrum $E(k)$ (energy per unit wavenumber). Note that
 
