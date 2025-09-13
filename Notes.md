@@ -14,10 +14,10 @@ $$
 [E(k)] = L^3/T^2 = [\varepsilon]^ak^b = (L^2/T^3)^a L^{-b} \implies 2a+b=3,~~2a=3~~\therefore a=2/3,~~b=-5/3.
 $$
 
-From this, we can write
+From this, we conclude,
 
 $$
-E(k) \propto \varepsilon^{2/3} k^{-5/3}
+E(k) \propto \varepsilon^{2/3} k^{-5/3}.
 $$
 
 For a 3D turbulent fluid, we require the isotropic 3D energy spectrum $P(k)$ (power per Fourier mode), 
@@ -32,3 +32,10 @@ $$
 |\tilde{v}(k)| \propto \sqrt{P(k)} \propto k^{-11/6}
 $$
 
+The total energy is
+
+$$
+E_\text{tot} = \int E(k) dk = \int 4 \pi P(k) k^2 dk. 
+$$
+
+We can use this as a sanity check.
