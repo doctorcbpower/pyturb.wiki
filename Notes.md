@@ -11,7 +11,7 @@ $$
 with physical quantities $k$ (wavenumber, $1/L$) and $\varepsilon$ (energy cascade rate, $L^2/T^3$). Dimensionally, we expect
 
 $$
-[E(k)] = L^3/T^2 = [\varepsilon]^ak^b = (L^2/T^3)^a L^{-b} \implies 2a+b=3, 2a=3 \therefore a=2/3, b=-5/3.
+[E(k)] = L^3/T^2 = [\varepsilon]^ak^b = (L^2/T^3)^a L^{-b} \implies~~2a+b=3,~~2a=3~~\therefore~~a=2/3,~~b=-5/3.
 $$
 
 From this, we can write
